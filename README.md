@@ -48,3 +48,28 @@ The system uses **Smart Defaults** for LLM selection:
 ## Known Limitations
 - **Processing**: Large file parsing is synchronous.
 - **Memory**: Requires ~8GB+ RAM for 8B model + ChromaDB.
+
+## Future Enhancements
+
+### Security & Safety
+- **Input Validation**: Add comprehensive validation for file uploads, folder names, and query inputs
+- **File Security**: Implement file size limits (e.g., 10MB), content type validation, and upload security checks
+- **CORS Configuration**: Make CORS origins configurable via environment variables for production deployment
+- **Environment Security**: Add security headers and ensure proper environment variable handling
+
+### Code Quality & Reliability
+- **Health Check**: Add `/health` endpoint for monitoring application status
+- **Error Handling**: Implement proper logging with Python logging module and structured error responses
+- **Re-indexing**: Add functionality to rebuild vector index for existing documents
+- **Testing**: Expand test coverage to include query functionality, error cases, and integration tests
+
+### Performance & Optimization
+- **Async Processing**: Make PDF parsing asynchronous to prevent blocking for large files
+- **Smart Chunking**: Implement token-based chunking instead of character-based for better semantic splitting
+- **Caching**: Add response caching and embedding caching for improved performance
+- **Batching**: Implement batch processing for multiple documents and embeddings
+
+### User Experience
+- **Configuration UI**: Add web interface for managing LLM providers, chunk settings, and system configuration
+- **Frontend Environment**: Make API_BASE configurable via environment variables in frontend
+- **Advanced Features**: Support for multi-language documents, document versioning, and advanced search filters
