@@ -1,0 +1,27 @@
+# System
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+debug_venv/
+.env
+
+# Backend
+backend/.env
+backend/venv/
+backend/rag_app.db
+backend/chroma_db/
+backend/uploads/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
